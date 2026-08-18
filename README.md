@@ -1,46 +1,29 @@
-# 👋 Hi, I'm Matias Semelman
+# Matias Semelman
 
-## 🛠️ Product-Minded | AI-Native | Builder at Scale
+I am an AI Full Stack Developer based in Buenos Aires. I work at PSH, supporting product engineering for a U.S. EdTech platform.
 
-I’m a **Product-Minded, AI-Native Full-Stack Developer**.  
-I build and iterate features that balance **real user needs, technical feasibility, and long-term learning**.
+Since around August 2025, Claude Code and Codex have been part of my primary development workflow. I use them across the SDLC, for technical spikes and in the second-brain system I use to keep context and decisions retrievable.
 
-Currently at **PSH**, I work for a **US EdTech platform with 10M+ active users**, where I’ve:
-- 🚀 Shipped **MVP features used at scale**, learning to design for high-concurrency environments.
-- 🤖 Been trusted to **lead two new AI-driven MVPs**, from ideation to launch for millions of students and teachers.
-- 🔍 Developed a **debugging and planning methodology for AI-first features**, helping us ship faster and more reliably.
+## Current work
 
-Outside my main role, I’ve launched several side products  
-(*Sesion a Sesion, AIProductSelfi, PeluApp, Club.Nails*) — most failed, all taught me to **listen to users, prioritize, and kill ideas quickly**.
+- Building internal developer tooling for dependency-security remediation with explicit gates, preflight checks and a run ledger.
+- Implementing ephemeral environments for isolated development and validation workflows.
 
----
+## Selected public work
 
-## 🏆 Highlights
-- 🧩 **AI-First Mindset:** I know how to debug and plan AI-driven features — from prompt design to production rollout.
-- 📈 **MVP → Scale:** Shipped early versions of EdTech features that reached **10M+ active users**.
-- 🗣️ **User-Centered Iteration:** Learned to listen to users, prioritize what matters, and iterate instead of over-building.
-- 🤝 **Healthy Work Culture Advocate:** I value environments that balance ambition with sustainable, responsible practices — I’ve seen how it improves both people and products.
+### [Deliberate Guitar](https://guitar-practice-opal.vercel.app)
 
----
+A full-stack practice system built with Next.js, React, TypeScript and Neon PostgreSQL. It turns practice history into structured analysis and then uses that analysis to generate coaching insights. The AI path handles missing configuration, empty data and invalid model output explicitly.
 
-## 🔧 Core Skills
-- **Frontend:** React 18, Next.js 14, Redux, Styled-Components, Tailwind  
-- **Backend:** Node.js, Express, PostgreSQL, REST APIs, Microservices  
-- **AI-Driven Development:** Claude Code, Cursor, Prompt Engineering, Multi-Agent Patterns  
-- **Scale & Workflow:** Docker, AWS (EC2, RDS), CI/CD, Agile/Scrum
+[Live demo](https://guitar-practice-opal.vercel.app) | [Source code](https://github.com/matiassemelman/guitar-practice)
 
----
+## Working with
 
-## 🌱 How I Work
-- **AI-First but Pragmatic:** LLMs are tools to accelerate learning and shipping — not magic bullets.
-- **Iterate & Learn:** Start small, observe real users, adjust fast.
-- **Product over Hype:** I care about solving problems that matter, not chasing buzzwords.
-- **Human-Centered:** Believe that great teams protect focus, creativity, and mental health.
+React, Next.js, TypeScript, PostgreSQL, OpenAI API, Claude Code and Codex.
 
----
+## Contact
 
-## 📫 Let’s Connect
-- 📧 [matias.semelman@gmail.com](mailto:matiassemelman@gmail.com)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/matias-semelman)  
+- [LinkedIn](https://www.linkedin.com/in/matias-semelman)
+- [matias.semelman@gmail.com](mailto:matias.semelman@gmail.com)
 
-> I’m open to opportunities where **AI-driven product development meets user-centric learning and sustainable team culture.**
+English C1. Open to remote contractor roles in Applied AI, AI Product, AI Full-Stack and agentic software engineering.
