@@ -11,9 +11,15 @@ Since around August 2025, Claude Code and Codex have been part of my primary dev
 
 ## Selected public work
 
+### [Vendor Evidence Desk](https://vendor-evidence-desk.vercel.app/)
+
+An interactive AI/full-stack case study for governed supplier onboarding. Three bounded document analyzers cite exact source excerpts; deterministic rules preserve a bank-account conflict; a reviewer approves one exact revision before an idempotent mock export. The live demo uses synthetic data and labels live execution and replay explicitly.
+
+[Live demo](https://vendor-evidence-desk.vercel.app/) | [Architecture walkthrough](https://vendor-evidence-desk.vercel.app/architecture) | [Source code](https://github.com/matiassemelman/vendor-evidence-desk)
+
 ### [Deliberate Guitar](https://guitar-practice-opal.vercel.app)
 
-A full-stack practice system built with Next.js, React, TypeScript and Neon PostgreSQL. It turns practice history into structured analysis and then uses that analysis to generate coaching insights. The AI path handles missing configuration, empty data and invalid model output explicitly.
+A full-stack practice system built with Next.js, React, TypeScript and Neon PostgreSQL. It turns practice history into structured analysis and coaching insights, with explicit handling for missing configuration, empty data and invalid model output.
 
 [Live demo](https://guitar-practice-opal.vercel.app) | [Source code](https://github.com/matiassemelman/guitar-practice)
 
