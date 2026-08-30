@@ -6,7 +6,7 @@ Since around August 2025, Claude Code and Codex have been part of my primary dev
 
 ## Current work
 
-- Building internal developer tooling for dependency-security remediation with explicit gates, preflight checks and a run ledger.
+- Building internal AI developer tooling for dependency-security remediation with explicit gates, preflight checks and a run ledger.
 - Implementing ephemeral environments for isolated development and validation workflows.
 
 ## Selected public work
